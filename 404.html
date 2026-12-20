@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Page not found</title>
+<script>
+  var p = location.pathname;
+  if (p === '/scrapbook' || p.indexOf('/scrapbook/') === 0) {
+    location.replace('https://alexanderlarge.com' + p + location.search + location.hash);
+  }
+</script>
+</head>
+<body>
+<noscript><p><a href="https://alexanderlarge.com/scrapbook/">https://alexanderlarge.com/scrapbook/</a></p></noscript>
+<p id="nf">Page not found. <a href="https://alexanderlarge.com/">alexanderlarge.com</a></p>
+<script>
+  if (location.pathname.indexOf('/scrapbook') === 0) document.getElementById('nf').hidden = true;
+</script>
+</body>
+</html>
